@@ -2270,8 +2270,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@zip.js/zip.js@2.31.1':
-    resolution: {integrity: sha512-g4M77DgIk9cKzBOg5PpUZzmNNJ2zhCRo9eFI23V53zXPp+8X4MHHR4LI1PMwvml5x4U6IVP4sdR28Nc+ZtMoLw==}
+  '@zip.js/zip.js@2.33.0':
+    resolution: {integrity: sha512-FIOvXEu6xna6/phtyGSRNZTxrQDyoMhQ0PMZLMkzTzJwDnoFa1I2l8RkjHTlR3OMZ7NIT5SyCLQSzrCViMjQUg==}
     engines: {bun: '>=0.7.0', deno: '>=1.0.0', node: '>=18.0.0'}
 
   acorn-jsx@5.3.2:
@@ -3783,8 +3783,8 @@ packages:
       encoding:
         optional: true
 
-  node-releases@2.0.71:
-    resolution: {integrity: sha512-cStaBkGexA4a3nKGgUOEwSMTmRkRtj6KQGFAPpa/erYWTA72Hkc63mAP1pAC+TA96cdXdGbX5mKDojzdqRR1Kg==}
+  node-releases@2.0.72:
+    resolution: {integrity: sha512-DfKVDIpTT6idibqkOHHrgDpjY30KNm2NDr1i4pTFwDxkhS4C+9ydkx0IAV9WVMYc5kBtCsNTgTc2BXPcdRELDw==}
     engines: {node: '>=18'}
 
   object-assign@4.1.1:
@@ -6810,7 +6810,7 @@ snapshots:
   '@yuku-toolchain/win32-x64@0.30.2':
     optional: true
 
-  '@zip.js/zip.js@2.31.1': {}
+  '@zip.js/zip.js@2.33.0': {}
 
   acorn-jsx@5.3.2(acorn@8.19.2):
     dependencies:
@@ -6969,7 +6969,7 @@ snapshots:
       baseline-browser-mapping: 2.11.46
       caniuse-lite: 1.0.30001835
       electron-to-chromium: 1.5.517
-      node-releases: 2.0.71
+      node-releases: 2.0.72
       update-browserslist-db: 1.4.1(browserslist@4.30.0)
 
   buffer@6.0.3:
@@ -8432,7 +8432,7 @@ snapshots:
     dependencies:
       whatwg-url: 5.0.0
 
-  node-releases@2.0.71: {}
+  node-releases@2.0.72: {}
 
   object-assign@4.1.1: {}
 
@@ -9078,7 +9078,7 @@ snapshots:
       '@bundled-es-modules/deepmerge': 4.3.2
       '@bundled-es-modules/glob': 15.0.5
       '@bundled-es-modules/memfs': 4.17.0
-      '@zip.js/zip.js': 2.31.1
+      '@zip.js/zip.js': 2.33.0
       chalk: 5.6.2
       change-case: 5.4.4
       colorjs.io: 0.5.2
